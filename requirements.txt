@@ -1,0 +1,11 @@
+claude-agent-sdk>=0.1.61
+customtkinter>=5.2.2
+sounddevice>=0.4.6
+numpy>=1.26.0,<2.3.0
+faster-whisper>=1.0.3
+pyttsx3>=2.90
+python-dotenv>=1.0.1
+# webrtcvad-wheels ships prebuilt Windows binaries (the plain `webrtcvad`
+# package requires building C extensions, which fails without MSVC). Used
+# by Live Mode's voice-activity detector.
+webrtcvad-wheels>=2.0.14
